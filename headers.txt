@@ -1,0 +1,48 @@
+GET https://openlibrary.org/search.json?title=Turing 
+200
+399 ms
+Network
+Request Headers
+User-Agent: PostmanRuntime/7.51.0
+Accept: */*     
+Cache-Control: no-cache    //forces server to send new date rather than cached version
+Postman-Token: f1af3b48-034c-4d54-a823-1e27ef8176a5    
+Host: openlibrary.org   //specifies domain name that request is targeting
+Accept-Encoding: gzip, deflate, br  //requests network connection stay often after exchange
+Connection: keep-alive
+Response Headers
+Server: nginx/1.28.1
+Date: Sun, 01 Feb 2026 06:09:08 GMT 
+Content-Type: application/json  //tells client data is formatted as JSON
+Transfer-Encoding: chunked //tells us that data was sent in chunks instead of everything at once
+Connection: keep-alive //confirms server agreed to keep connection open 
+x-served-by: FastAPI 
+Referrer-Policy: no-referrer-when-downgrade     //setting that controls how much info is shared if user clicks a link to another page
+Content-Encoding: gzip
+
+=====
+
+GET https://openlibrary.org/works/OL61215W.json
+200
+56 ms
+Network
+Request Headers
+User-Agent: PostmanRuntime/7.51.0
+Accept: */*
+Cache-Control: no-cache
+Postman-Token: fe9e5da1-c21d-4861-a7ef-415fd895c23c
+Host: openlibrary.org
+Accept-Encoding: gzip, deflate, br
+Connection: keep-alive
+Response Headers
+Server: nginx/1.28.1
+Date: Sun, 01 Feb 2026 06:09:12 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+access-control-allow-origin: *     // allows website to fetch data using Js 
+access-control-allow-method: GET, OPTIONS //specifies that can only be accessed by GET request
+access-control-max-age: 86400   //tells browser it can cache permission endpoints for 24 hours (86400 seconds)
+x-ol-stats: "MC 2 0.001 TT 0 0.004"    
+Referrer-Policy: no-referrer-when-downgrade
+Content-Encoding: gzip
